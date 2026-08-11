@@ -1,0 +1,1 @@
+import{n as e}from"./index-DAIHvB3G.js";import{r as t}from"./Section-B-JJqw_F.js";import{c as n,i as r,l as i,u as a}from"./sections-BXyooMIU.js";var o=e();function s(){return(0,o.jsxs)(t,{children:[(0,o.jsx)(n,{}),(0,o.jsx)(a,{}),(0,o.jsx)(i,{}),(0,o.jsx)(r,{})]})}export{s as component};
