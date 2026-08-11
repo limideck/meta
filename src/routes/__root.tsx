@@ -90,8 +90,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "twitter:title", content: "元启创智 MetaXAI｜AI 智能体赋能工业测试" },
       { property: "og:description", content: "元启创智 MetaXAI 专注 AI 赋能测试，MetaXTest 测试智能体实现工业测试全流程自动化。" },
       { name: "twitter:description", content: "元启创智 MetaXAI 专注 AI 赋能测试，MetaXTest 测试智能体实现工业测试全流程自动化。" },
-      { property: "og:image", content: "/og-image.png" },
-      { name: "twitter:image", content: "/og-image.png" },
+      { property: "og:image", content: `${import.meta.env.BASE_URL}og-image.png` },
+      { name: "twitter:image", content: `${import.meta.env.BASE_URL}og-image.png` },
     ],
     links: [
       {
@@ -104,7 +104,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         rel: "stylesheet",
         href: "https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap",
       },
-      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
+      { rel: "icon", href: `${import.meta.env.BASE_URL}favicon.ico`, type: "image/x-icon" },
     ],
   }),
 

@@ -7,6 +7,10 @@
 import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 
 export default defineConfig({
+  vite: {
+    // GitHub Pages 站点部署在 https://limideck.github.io/meta/ 子路径下。
+    base: "/meta/",
+  },
   tanstackStart: {
     // Used during build/prerender only. Runtime is pure static HTML.
     server: { entry: "server" },
